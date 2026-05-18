@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s;
+}
+
+.container {
+    width: 90%;
+    max-width: 700px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    color: #333;
+}
+
+#themeBtn {
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    background: #333;
+    color: white;
+}
+
+.stats {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.card {
+    flex: 1;
+    background: #6c5ce7;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card p {
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.task-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.task-form input,
+.task-form select,
+.task-form button,
+#search {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.task-form button {
+    background: #6c5ce7;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+.filters {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.filters button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    background: #4834d4;
+    color: white;
+    cursor: pointer;
+}
+
+.progress-container {
+    width: 100%;
+    height: 12px;
+    background: #ddd;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: limegreen;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.task {
+    background: #f1f1f1;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.task h3 {
+    margin-bottom: 8px;
+}
+
+.task p {
+    margin: 5px 0;
+}
+
+.high {
+    border-left: 6px solid red;
+}
+
+.medium {
+    border-left: 6px solid orange;
+}
+
+.low {
+    border-left: 6px solid green;
+}
+
+.completed {
+    opacity: 0.6;
+    text-decoration: line-through;
+}
+
+.task button {
+    margin-top: 10px;
+    margin-right: 5px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.complete-btn {
+    background: green;
+    color: white;
+}
+
+.delete-btn {
+    background: red;
+    color: white;
+}
+
+.edit-btn {
+    background: orange;
+    color: white;
+}
+
+.clear-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: crimson;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.dark-mode {
+    background: #1e1e2f;
+}
+
+.dark-mode .container {
+    background: #2d2d44;
+    color: white;
+}
+
+.dark-mode input,
+.dark-mode select {
+    background: #444;
+    color: white;
+    border: none;
+}
+
+.dark-mode .task {
+    background: #3b3b5c;
+    color: white;
+}
+
+.dark-mode .task p,
+.dark-mode .task h3 {
+    color: white;
+}
